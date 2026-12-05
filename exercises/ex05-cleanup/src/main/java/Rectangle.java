@@ -1,3 +1,4 @@
+
 /** Represents a rectangle with width and height. */
 public class Rectangle {
     private double width;
